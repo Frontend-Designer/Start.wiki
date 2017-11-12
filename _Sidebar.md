@@ -1,5 +1,7 @@
 # 박영웅
 
+- [클로저](https://github.com/Frontend-Designer/START/wiki/About-Closure)
+
 # 송은정
 
 - [코어 함수](https://github.com/Frontend-Designer/START/wiki/Core-Functions-&-Methods)
