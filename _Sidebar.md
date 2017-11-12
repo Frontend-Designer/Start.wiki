@@ -8,6 +8,8 @@
 
 # 최민희
 
+- [SCSS 문법](https://github.com/Frontend-Designer/START/wiki/SCSS-Syntax)
+
 # 천정은
 
 - [함수에 대해서](https://github.com/Frontend-Designer/START/wiki/Function)
