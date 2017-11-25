@@ -11,6 +11,7 @@
 # 최민희
 
 - [SCSS 문법](https://github.com/Frontend-Designer/START/wiki/SCSS-Syntax)
+- [ES6 const/let & Arrow function](https://github.com/Frontend-Designer/Start/wiki/ES6-const-let-&-Arrow-function)
 
 # 천정은
 
